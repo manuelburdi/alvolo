@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AlVolo — Free local LAN file transfer between Windows and iPhone</title>
+  <meta name="description" content="AlVolo is a free Windows 10 and Windows 11 app to transfer files, folders, links, and text between Windows PCs and iPhone over your local Wi-Fi/LAN. No cloud, no account, no iPhone app required.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Manuel Burdi">
+  <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121214" media="(prefers-color-scheme: dark)">
+
+  <link rel="canonical" href="https://manuelburdi.github.io/alvolo/en/">
+  <link rel="alternate" hreflang="it" href="https://manuelburdi.github.io/alvolo/">
+  <link rel="alternate" hreflang="en" href="https://manuelburdi.github.io/alvolo/en/">
+  <link rel="alternate" hreflang="x-default" href="https://manuelburdi.github.io/alvolo/">
+
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png" sizes="180x180">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:site_name" content="AlVolo">
+  <meta property="og:url" content="https://manuelburdi.github.io/alvolo/en/">
+  <meta property="og:title" content="AlVolo — Local LAN file transfer between Windows and iPhone">
+  <meta property="og:description" content="Send files, folders, links, and text over Wi-Fi or LAN between Windows PCs and iPhone. Free, no cloud, no account, and no app to install on iPhone.">
+  <meta property="og:image" content="https://manuelburdi.github.io/alvolo/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="AlVolo desktop window on Windows with iPhone connected via Safari">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AlVolo — Local LAN file transfer between Windows and iPhone">
+  <meta name="twitter:description" content="Free Windows 10/11 utility for local Wi-Fi/LAN transfers between Windows PCs and iPhone via Safari. No cloud, no account, no telemetry.">
+  <meta name="twitter:image" content="https://manuelburdi.github.io/alvolo/assets/img/og-image.png">
+
+  <link rel="stylesheet" href="../assets/style.css">
+
+  <!-- Structured Data: SoftwareApplication -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "AlVolo",
+    "alternateName": "AlVolo LAN File Transfer",
+    "url": "https://manuelburdi.github.io/alvolo/en/",
+    "downloadUrl": "https://apps.microsoft.com/detail/9NLWDHGXSX9T",
+    "installUrl": "https://apps.microsoft.com/detail/9NLWDHGXSX9T",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Windows 10, Windows 11",
+    "softwareVersion": "1.8.3",
+    "inLanguage": ["en", "it"],
+    "isAccessibleForFree": true,
+    "description": "Free Windows 10 and Windows 11 (64-bit) utility to transfer files, folders, links, and text over local Wi-Fi/LAN between Windows PCs and iPhone via Safari. No cloud, no account, no ads, and no telemetry.",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "EUR"
+    },
+    "author": {
+      "@type": "Person",
+      "name": "Manuel Burdi"
+    },
+    "screenshot": [
+      "https://manuelburdi.github.io/alvolo/assets/img/invia-light.png",
+      "https://manuelburdi.github.io/alvolo/assets/img/iphone-light.png",
+      "https://manuelburdi.github.io/alvolo/assets/img/cronologia-light.png"
+    ],
+    "featureList": [
+      "100% local Wi-Fi/LAN transfer of files, folders, links, and text with no cloud or external servers",
+      "Screen-edge drop strip (right, left, or both edges) with stacked parallel transfers and per-transfer Cancel",
+      "iPhone pairing via QR code and Safari with no iPhone app to install",
+      "Optional automatic HEIC to JPG conversion in an isolated process",
+      "Smart Ctrl+V for screenshots, copied files, links, and text, plus optional Alt+Shift+V shortcut",
+      "LAN security with HTTPS/TLS 1.2, certificate pinning between PCs, and PAKE (SPAKE2) pairing",
+      "Explicit Accept/Decline prompts, Trusted device option, Windows Defender scan, and Mark of the Web",
+      "Up to 100 files and 16 GB per transfer, text up to 64 KB"
+    ]
+  }
+  </script>
+
+  <!-- Structured Data: FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do I transfer photos from iPhone to a Windows PC without cloud or cables?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Install AlVolo on Windows from the Microsoft Store, connect both devices to the same Wi-Fi network, click Pair device, and scan the QR code with the iPhone Camera. A local Safari page opens immediately so you can send photos, files, links, and text straight to your PC, with optional automatic HEIC to JPG conversion."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does AlVolo work without an Internet connection?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Every transfer stays strictly on your local Wi-Fi or LAN network. No file, link, or text ever passes through external servers or cloud storage."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I need to install an app on my iPhone?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. On iPhone, AlVolo runs directly in Safari after scanning the QR code shown on Windows. You can send and receive photos, files, links, and text and end the session anytime using the Disconnect button."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does AlVolo support Android?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. AlVolo is built for Windows 10 and Windows 11 (64-bit) PCs and iPhone via Safari. Android is not supported."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What are the file size and count limits?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Each transfer supports up to 100 files and up to 16 GB total. Plain text and links support up to 64 KB."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How does AlVolo keep local network transfers secure?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "PC-to-PC transfers use HTTPS/TLS 1.2 with certificate pinning and PAKE (SPAKE2) pairing via a 6-digit code and 4 visual symbols (or QR). Incoming transfers require explicit Accept/Decline approval (unless marked as Trusted), files from other PCs are scanned with Windows Defender before saving, and Mark of the Web (MotW) is applied."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is AlVolo really free? Does it collect telemetry?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, AlVolo is completely free. There is no account required, no subscription, no ads, and zero telemetry."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to main content</a>
+  <a class="edge-strip-anchor" href="#edge-strip" aria-label="Learn about the screen-edge strip" title="Screen-edge strip"></a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand-link" href="./" aria-label="AlVolo — Home">
+        <span class="brand-wordmark" aria-hidden="true"><span>Al</span><svg class="brand-v" viewBox="0 0 256 256" fill="none"><path fill="currentColor" d="M 24 68 H 70 L 113 166 L 90 218 Z"/><path fill="var(--accent)" d="M 110 218 L 189 38 H 235 L 156 218 Z"/></svg><span>olo</span></span>
+      </a>
+
+      <nav class="header-nav" aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="#edge-strip">How it works</a></li>
+          <li class="nav-hide-xs"><a href="#security">Security</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+
+        <div class="lang-switch" aria-label="Language">
+          <a href="../" hreflang="it" lang="it">IT</a>
+          <span class="is-current" aria-current="page">EN</span>
+        </div>
+
+        <a class="btn btn-secondary btn-sm header-store-btn" href="https://apps.microsoft.com/detail/9NLWDHGXSX9T" rel="noopener">Microsoft Store</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-copy">
+          <h1>Transfer files between Windows and iPhone on your local network.</h1>
+          <p class="hero-lead">Send files, folders, links, and text over Wi-Fi or LAN. Free, no cloud, no account, and no app to install on iPhone.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://apps.microsoft.com/detail/9NLWDHGXSX9T" rel="noopener">Get it from Microsoft Store</a>
+            <a class="btn btn-secondary" href="#iphone">How iPhone pairing works</a>
+          </div>
+          <p class="hero-meta">Windows 10 &amp; 11 (64-bit) · iPhone via Safari · Version 1.8.3 · Free, zero telemetry</p>
+        </div>
+
+        <figure class="hero-shot">
+          <div class="shot-frame">
+            <picture>
+              <source srcset="../assets/img/invia-dark.png" media="(prefers-color-scheme: dark)">
+              <img src="../assets/img/invia-light.png" width="1252" height="853" alt="AlVolo 1.8.3 main window on Windows showing two online PCs, an iPhone connected via Safari, and quick send controls" fetchpriority="high">
+            </picture>
+          </div>
+          <figcaption>App screenshots show the Italian interface.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Edge strip + Ctrl+V -->
+    <section class="section" id="edge-strip">
+      <div class="wrap split">
+        <div>
+          <h2 class="section-title">Drop files on your screen edge, send right away.</h2>
+          <p class="section-lead">A 3-pixel coral strip rests along your monitor edge — right, left, or both — ready whenever you drag a file, out of the way while you work.</p>
+
+          <ul class="feature-points">
+            <li>
+              <strong>Stacked parallel transfers</strong>
+              Drop multiple files or folders in sequence: each transfer stacks cleanly with its own <em>Cancel</em> button.
+            </li>
+            <li>
+              <strong>Smart <kbd>Ctrl+V</kbd></strong>
+              Paste screenshots, copied files from File Explorer, URLs, or plain text directly into the main window.
+            </li>
+            <li>
+              <strong>Quick shortcut <kbd>Alt+Shift+V</kbd></strong>
+              Optional global shortcut to send your clipboard straight to your default device without switching windows.
+            </li>
+          </ul>
+        </div>
+
+        <div class="edge-stage" aria-label="Screen-edge strip transfer preview">
+          <span class="edge-stage-label">Screen edge · 3 px</span>
+          <picture>
+            <source srcset="../assets/img/fascia-stack-dark.png" media="(prefers-color-scheme: dark)">
+            <img src="../assets/img/fascia-stack-light.png" width="361" height="280" loading="lazy" alt="Two stacked AlVolo transfers next to the screen edge, each with its own Cancel button">
+          </picture>
+        </div>
+      </div>
+    </section>
+
+    <!-- iPhone without an app -->
+    <section class="section" id="iphone">
+      <div class="wrap split split--iphone">
+        <div class="iphone-stage">
+          <div class="iphone-frame">
+            <picture>
+              <source srcset="../assets/img/iphone-dark.png" media="(prefers-color-scheme: dark)">
+              <img src="../assets/img/iphone-light.png" width="493" height="1062" loading="lazy" alt="AlVolo local web page running in Safari on iPhone with Photos and files, Send link or text, and Disconnect controls">
+            </picture>
+          </div>
+        </div>
+
+        <div>
+          <h2 class="section-title">iPhone via Safari, no app to install.</h2>
+          <p class="section-lead">Move photos, documents, links, and text between iPhone and Windows over your local Wi-Fi — no cables, no cloud upload.</p>
+
+          <ol class="step-list">
+            <li>
+              <strong>Open Pair device on Windows</strong>
+              AlVolo generates a local QR code valid only on your Wi-Fi/LAN.
+            </li>
+            <li>
+              <strong>Scan with the iPhone Camera</strong>
+              AlVolo opens straight in Safari: no App Store download and no sign-in required.
+            </li>
+            <li>
+              <strong>Send, receive, and disconnect anytime</strong>
+              Enable optional automatic <strong>HEIC → JPG</strong> conversion (in an isolated process) and end the session right from iPhone with <em>Disconnect</em>.
+            </li>
+          </ol>
+
+          <p class="note-line">Supports Windows 10/11 (64-bit) and any iPhone via Safari. Android is not supported.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- History & Native look -->
+    <section class="section" id="history">
+      <div class="wrap">
+        <h2 class="section-title">Local history and native appearance.</h2>
+        <p class="section-lead">Every file, link, or text you exchange is logged locally on your PC so you can find, open, or copy it in one click.</p>
+
+        <div class="history-grid">
+          <div class="shot-frame">
+            <picture>
+              <source srcset="../assets/img/cronologia-dark.png" media="(prefers-color-scheme: dark)">
+              <img src="../assets/img/cronologia-light.png" width="1252" height="853" loading="lazy" alt="AlVolo history view with All, Files, and Links and text filters, search bar, and Show or Copy actions">
+            </picture>
+          </div>
+
+          <ul class="compact-facts">
+            <li>
+              <strong>Instant search and filters</strong>
+              Filter by <em>All</em>, <em>Files</em>, or <em>Links and text</em> and search locally by filename or text content.
+            </li>
+            <li>
+              <strong>Automatic light/dark theme and accent colors</strong>
+              Matches Windows light or dark mode, with 6 calibrated accent colors plus your Windows system accent.
+            </li>
+            <li>
+              <strong>Interactive first-run guide</strong>
+              Walks through the core gestures on first launch and stays available anytime in Settings.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Security & Technical Specs -->
+    <section class="section" id="security">
+      <div class="wrap">
+        <h2 class="section-title">Verifiable security and clear limits.</h2>
+        <p class="section-lead">No middleman servers, no hidden quotas: how AlVolo protects local transfers and its exact technical bounds.</p>
+
+        <div class="security-grid">
+          <ul class="security-list">
+            <li>
+              <strong>100% local network, HTTPS/TLS 1.2</strong>
+              Traffic never leaves your Wi-Fi or LAN. PC-to-PC connections verify peer identity with certificate pinning.
+            </li>
+            <li>
+              <strong>PAKE (SPAKE2) device pairing</strong>
+              Pairing two PCs uses a 6-digit code protected by PAKE (SPAKE2) plus 4 visual verification symbols (or QR code).
+            </li>
+            <li>
+              <strong>Explicit approval and Trusted devices</strong>
+              Every incoming transfer prompts <em>Accept</em> or <em>Decline</em>. Mark your own devices as <em>Trusted</em> for uninterrupted transfers.
+            </li>
+            <li>
+              <strong>Windows Defender &amp; Mark of the Web (MotW)</strong>
+              Files received from other PCs are scanned by Windows Defender before saving and tagged with Mark of the Web.
+            </li>
+          </ul>
+
+          <div class="spec-panel">
+            <table class="spec-table" aria-label="AlVolo technical specifications">
+              <tbody>
+                <tr>
+                  <th scope="row">Current version</th>
+                  <td>1.8.3</td>
+                </tr>
+                <tr>
+                  <th scope="row">Price</th>
+                  <td>Free · no account, ads, or telemetry</td>
+                </tr>
+                <tr>
+                  <th scope="row">Desktop platforms</th>
+                  <td>Windows 10 &amp; Windows 11 (64-bit)</td>
+                </tr>
+                <tr>
+                  <th scope="row">Mobile platform</th>
+                  <td>iPhone via Safari (Android not supported)</td>
+                </tr>
+                <tr>
+                  <th scope="row">Per-transfer limit</th>
+                  <td>Up to 100 files · max 16 GB</td>
+                </tr>
+                <tr>
+                  <th scope="row">Text / link limit</th>
+                  <td>Up to 64 KB</td>
+                </tr>
+                <tr>
+                  <th scope="row">Transport security</th>
+                  <td>HTTPS/TLS 1.2 · certificate pinning · PAKE (SPAKE2)</td>
+                </tr>
+                <tr>
+                  <th scope="row">File protection</th>
+                  <td>Windows Defender · Mark of the Web (MotW)</td>
+                </tr>
+                <tr>
+                  <th scope="row">Official Store</th>
+                  <td>Microsoft Store (ID: 9NLWDHGXSX9T)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="wrap">
+        <h2 class="section-title">Frequently asked questions</h2>
+        <div class="faq-list">
+          <details>
+            <summary>How do I transfer photos from iPhone to a Windows PC without cloud or cables?</summary>
+            <p>Install AlVolo on Windows from the Microsoft Store, connect both devices to the same Wi-Fi network, click <strong>Pair device</strong>, and scan the QR code with the iPhone Camera. A local Safari page opens immediately so you can send photos, files, links, and text straight to your PC, with optional automatic HEIC to JPG conversion.</p>
+          </details>
+
+          <details>
+            <summary>Does AlVolo work without an Internet connection?</summary>
+            <p>Yes. Every transfer stays strictly on your local Wi-Fi or LAN network. No file, link, or text ever passes through external servers or cloud storage.</p>
+          </details>
+
+          <details>
+            <summary>Do I need to install an app on my iPhone?</summary>
+            <p>No. On iPhone, AlVolo runs directly in Safari after scanning the QR code shown on Windows. You can send and receive photos, files, links, and text and end the session anytime using the <em>Disconnect</em> button.</p>
+          </details>
+
+          <details>
+            <summary>Does AlVolo support Android?</summary>
+            <p>No. AlVolo is built for Windows 10 and Windows 11 (64-bit) PCs and iPhone via Safari. Android is not supported.</p>
+          </details>
+
+          <details>
+            <summary>What are the file size and count limits?</summary>
+            <p>Each transfer supports up to 100 files and up to 16 GB total. Plain text and links support up to 64 KB.</p>
+          </details>
+
+          <details>
+            <summary>How does AlVolo keep local network transfers secure?</summary>
+            <p>PC-to-PC transfers use HTTPS/TLS 1.2 with certificate pinning and PAKE (SPAKE2) pairing via a 6-digit code and 4 visual symbols (or QR). Incoming transfers require explicit <em>Accept/Decline</em> approval (unless marked as <em>Trusted</em>), files from other PCs are scanned with Windows Defender before saving, and Mark of the Web (MotW) is applied.</p>
+          </details>
+
+          <details>
+            <summary>Is AlVolo really free? Does it collect telemetry?</summary>
+            <p>Yes, AlVolo is completely free. There is no account required, no subscription, no ads, and zero telemetry.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing CTA -->
+    <section class="wrap">
+      <div class="closing-cta">
+        <div>
+          <h2>Ready on your local network.</h2>
+          <p>Free on the Microsoft Store for Windows 10 and Windows 11 (64-bit).</p>
+        </div>
+        <div class="closing-actions">
+          <a class="btn btn-primary" href="https://apps.microsoft.com/detail/9NLWDHGXSX9T" rel="noopener">Get it from Microsoft Store</a>
+          <a class="btn btn-secondary" href="https://manuelburdi.github.io/alvolo-privacy/" rel="noopener">Privacy Policy</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>© 2026 Manuel Burdi · AlVolo v1.8.3</div>
+      <div class="footer-links">
+        <a href="https://apps.microsoft.com/detail/9NLWDHGXSX9T" rel="noopener">Microsoft Store</a>
+        <a href="https://manuelburdi.github.io/alvolo-privacy/" rel="noopener">Privacy Policy</a>
+        <a href="../llms.txt">llms.txt</a>
+        <a href="../" hreflang="it" lang="it">Italiano</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
