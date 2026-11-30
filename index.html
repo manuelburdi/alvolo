@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AlVolo — Trasferisci file tra Windows e iPhone in rete locale, gratis</title>
-  <meta name="description" content="AlVolo è l'app gratuita per Windows 10 e 11 per trasferire file, cartelle, link e testi tra PC Windows e iPhone sulla stessa rete Wi-Fi/LAN. Nessun cloud, nessun account, nessuna app su iPhone.">
+  <title>AlVolo — Trasferisci e converti file tra Windows e iPhone in rete locale, gratis</title>
+  <meta name="description" content="AlVolo è l'app gratuita per Windows 10 e 11 per trasferire file, cartelle, link e testi tra PC Windows e iPhone sulla stessa rete Wi-Fi/LAN, con convertitore offline integrato in 6 categorie. Nessun cloud, nessun account, nessuna app su iPhone.">
   <meta name="robots" content="index, follow">
   <meta name="google-site-verification" content="SL7SoK5HLgD4ENAArIBjTie4hq5Xl4dRrOhWvV__TEs">
   <meta name="author" content="Manuel Burdi">
@@ -26,8 +26,8 @@
   <meta property="og:locale:alternate" content="en_US">
   <meta property="og:site_name" content="AlVolo">
   <meta property="og:url" content="https://manuelburdi.github.io/alvolo/">
-  <meta property="og:title" content="AlVolo — Trasferisci file tra Windows e iPhone in rete locale">
-  <meta property="og:description" content="File, cartelle, link e testi in Wi-Fi o LAN tra PC Windows e iPhone. Gratis, senza cloud, senza account e senza app su iPhone.">
+  <meta property="og:title" content="AlVolo — Trasferisci e converti file tra Windows e iPhone in rete locale">
+  <meta property="og:description" content="File, cartelle, link e testi in Wi-Fi o LAN tra PC Windows e iPhone, con convertitore offline integrato in 6 categorie. Gratis, senza cloud e senza app su iPhone.">
   <meta property="og:image" content="https://manuelburdi.github.io/alvolo/assets/img/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -35,8 +35,8 @@
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="AlVolo — Trasferisci file tra Windows e iPhone in rete locale">
-  <meta name="twitter:description" content="App gratuita per Windows 10 e 11. Trasferimenti locali in LAN/Wi-Fi tra PC Windows e iPhone via Safari, senza cloud né account.">
+  <meta name="twitter:title" content="AlVolo — Trasferisci e converti file tra Windows e iPhone in rete locale">
+  <meta name="twitter:description" content="App gratuita per Windows 10 e 11. Trasferimenti locali in LAN/Wi-Fi tra PC Windows e iPhone via Safari, con convertitore offline integrato e zero cloud.">
   <meta name="twitter:image" content="https://manuelburdi.github.io/alvolo/assets/img/og-image.png">
 
   <link rel="stylesheet" href="assets/style.css">
@@ -53,10 +53,10 @@
     "installUrl": "https://apps.microsoft.com/detail/9NLWDHGXSX9T",
     "applicationCategory": "UtilitiesApplication",
     "operatingSystem": "Windows 10, Windows 11",
-    "softwareVersion": "1.8.3",
+    "softwareVersion": "1.9.0",
     "inLanguage": ["it", "en"],
     "isAccessibleForFree": true,
-    "description": "App gratuita per Windows 10 e Windows 11 (64-bit) per trasferire file, cartelle, link e testi sulla rete locale Wi-Fi/LAN tra PC Windows e iPhone via Safari, senza cloud, senza account, senza pubblicità e senza telemetria.",
+    "description": "App gratuita per Windows 10 e Windows 11 (64-bit) per trasferire file, cartelle, link e testi sulla rete locale Wi-Fi/LAN tra PC Windows e iPhone via Safari, con convertitore file offline integrato in 6 categorie, senza cloud, senza account, senza pubblicità e senza telemetria.",
     "offers": {
       "@type": "Offer",
       "price": "0",
@@ -68,18 +68,19 @@
     },
     "screenshot": [
       "https://manuelburdi.github.io/alvolo/assets/img/invia-light.png",
+      "https://manuelburdi.github.io/alvolo/assets/img/convertitore-light.png",
       "https://manuelburdi.github.io/alvolo/assets/img/iphone-light.png",
       "https://manuelburdi.github.io/alvolo/assets/img/cronologia-light.png"
     ],
     "featureList": [
       "Trasferimento locale in Wi-Fi/LAN di file, cartelle, link e testi senza cloud né server esterni",
-      "Fascia sul bordo dello schermo (destro, sinistro o entrambi) per trascinare file con invii paralleli a cascata",
-      "Collegamento iPhone via QR e Safari senza alcuna app da installare su iPhone",
-      "Conversione automatica opzionale HEIC in JPG in processo isolato",
+      "Convertitore offline integrato in 6 categorie (Immagini, Video, Audio, Documenti/PDF, Dati/Testo, Archivi) prima dell'invio, alla ricezione o dalla Cronologia",
+      "Invio parallelo a due corsie intelligenti e fascia sul bordo dello schermo (destro, sinistro o entrambi)",
+      "Collegamento iPhone via QR e Safari senza app su iOS, con download multiplo in un unico archivio ZIP",
+      "Testi e link protetti fino ad Accetta con lettore integrato e scelta cartella rapida Salva come...",
       "Ctrl+V intelligente per screenshot, file, link e testi, più scorciatoia Alt+Shift+V",
-      "Sicurezza LAN con HTTPS/TLS 1.2, certificate pinning tra PC e abbinamento PAKE (SPAKE2)",
-      "Consenso esplicito Accetta/Rifiuta, opzione Fidato, scansione Windows Defender e Mark of the Web",
-      "Fino a 100 file e 16 GB per singolo invio, testo fino a 64 KB"
+      "Sicurezza LAN con HTTPS/TLS 1.2, certificate pinning tra PC, abbinamento PAKE (SPAKE2), Windows Defender e Mark of the Web",
+      "Fino a 1.000 file per invio, limite di ricezione configurabile (predefinito 50 GB, fino a 100 GB o nessun limite), testi fino a 64 KB"
     ]
   }
   </script>
@@ -95,7 +96,15 @@
         "name": "Come trasferire foto da iPhone a PC Windows senza cloud né cavi?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Installa AlVolo su Windows dal Microsoft Store, collegati allo stesso Wi-Fi, apri Abbina dispositivo e inquadra il codice QR con la Fotocamera dell'iPhone. Si apre una pagina locale in Safari da cui puoi inviare foto, file, link e testi direttamente al PC, con conversione automatica opzionale da HEIC a JPG."
+          "text": "Installa AlVolo su Windows dal Microsoft Store, collegati allo stesso Wi-Fi, apri Abbina dispositivo e inquadra il codice QR con la Fotocamera dell'iPhone. Si apre una pagina locale in Safari da cui puoi inviare foto, file, link e testi direttamente al PC, con conversione automatica opzionale da HEIC a JPG e download multiplo in ZIP."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Come funziona il convertitore file integrato?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "AlVolo 1.9.0 include un convertitore 100% offline in 6 categorie (Immagini, Video, Audio, Documenti/PDF, Dati/Testo e Archivi). Puoi scegliere il formato di uscita prima di inviare, convertire file già ricevuti dalla Cronologia o impostare regole automatiche alla ricezione: tutto avviene in locale in processi isolati senza caricare nulla su Internet."
         }
       },
       {
@@ -103,7 +112,7 @@
         "name": "AlVolo funziona senza connessione a Internet?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Sì. Tutti i trasferimenti avvengono esclusivamente sulla tua rete locale Wi-Fi o LAN. Nessun file, link o testo passa da server esterni o servizi cloud."
+          "text": "Sì. Tutti i trasferimenti e le conversioni avvengono esclusivamente sulla tua rete locale Wi-Fi o LAN. Nessun file, link o testo passa da server esterni o servizi cloud."
         }
       },
       {
@@ -111,7 +120,7 @@
         "name": "Serve installare un'app su iPhone?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "No. Su iPhone AlVolo funziona direttamente in Safari dopo aver inquadrato il QR mostrato dal PC. Puoi inviare e ricevere file, foto, link e testi e chiudere la sessione in qualsiasi momento con il tasto Disconnetti."
+          "text": "No. Su iPhone AlVolo funziona direttamente in Safari dopo aver inquadrato il QR mostrato dal PC. Puoi inviare e ricevere file, foto, link e testi, scaricare più file in un unico ZIP e chiudere la sessione in qualsiasi momento con il tasto Disconnetti."
         }
       },
       {
@@ -127,7 +136,7 @@
         "name": "Quali sono i limiti di dimensione e numero di file?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Ogni singolo invio supporta fino a 100 file per un massimo di 16 GB complessivi. I testi liberi e i link supportano fino a 64 KB."
+          "text": "Ogni singolo invio supporta fino a 1.000 file. Il limite di dimensione in ricezione è configurabile nelle Impostazioni (predefinito 50 GB; selezionabile tra 5 GB, 16 GB, 50 GB, 100 GB o nessun limite, con verifica automatica dello spazio libero su disco). I testi liberi e i link supportano fino a 64 KB."
         }
       },
       {
@@ -135,7 +144,7 @@
         "name": "Come protegge la sicurezza dei file sulla rete locale?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "I trasferimenti tra PC usano HTTPS/TLS 1.2 con certificate pinning e abbinamento protetto da PAKE (SPAKE2) con codice a 6 cifre e 4 simboli visivi (o QR). Ogni ricezione richiede consenso esplicito Accetta/Rifiuta (salvo dispositivi segnati come Fidati), i file da altri PC vengono controllati con Windows Defender prima del salvataggio e contrassegnati con Mark of the Web (MotW)."
+          "text": "I trasferimenti tra PC usano HTTPS/TLS 1.2 con certificate pinning e abbinamento protetto da PAKE (SPAKE2) con codice a 6 cifre e 4 simboli visivi (o QR). Ogni ricezione richiede consenso esplicito Accetta/Rifiuta (salvo dispositivi segnati come Fidati), i testi restano nascosti fino ad Accetta, e i file ricevuti da altri PC vengono controllati con Windows Defender prima del salvataggio e contrassegnati con Mark of the Web (MotW)."
         }
       },
       {
@@ -163,6 +172,7 @@
       <nav class="header-nav" aria-label="Navigazione principale">
         <ul class="nav-links">
           <li><a href="#fascia">Come funziona</a></li>
+          <li class="nav-hide-xs"><a href="#convertitore">Convertitore</a></li>
           <li class="nav-hide-xs"><a href="#sicurezza">Sicurezza</a></li>
           <li><a href="#faq">FAQ</a></li>
         </ul>
@@ -182,27 +192,27 @@
     <section class="hero">
       <div class="wrap">
         <div class="hero-copy">
-          <h1>Trasferisci file tra Windows e iPhone sulla tua rete locale.</h1>
-          <p class="hero-lead">File, cartelle, link e testi in Wi-Fi o LAN. Gratis, senza cloud, senza account e senza installare alcuna app su iPhone.</p>
+          <h1>Trasferisci e converti file tra Windows e iPhone sulla tua rete locale.</h1>
+          <p class="hero-lead">File, cartelle, link e testi in Wi-Fi o LAN, con convertitore offline integrato in 6 categorie. Gratis, senza cloud, senza account e senza app su iPhone.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="https://apps.microsoft.com/detail/9NLWDHGXSX9T" rel="noopener">Scarica da Microsoft Store</a>
-            <a class="btn btn-secondary" href="#iphone">Come collegare iPhone</a>
+            <a class="btn btn-secondary" href="#convertitore">Scopri il convertitore</a>
           </div>
-          <p class="hero-meta">Windows 10 e 11 (64-bit) · iPhone via Safari · Versione 1.8.3 · Gratis, zero telemetria</p>
+          <p class="hero-meta">Windows 10 e 11 (64-bit) · iPhone via Safari · Versione 1.9.0 · Gratis, zero telemetria</p>
         </div>
 
         <figure class="hero-shot">
           <div class="shot-frame">
             <picture>
               <source srcset="assets/img/invia-dark.png" media="(prefers-color-scheme: dark)">
-              <img src="assets/img/invia-light.png" width="1252" height="853" alt="Finestra principale di AlVolo 1.8.3 su Windows con due PC online, iPhone collegato via Safari e invio rapido di file, link o testi" fetchpriority="high">
+              <img src="assets/img/invia-light.png" width="1252" height="853" alt="Finestra principale di AlVolo 1.9.0 su Windows con due PC online, iPhone collegato via Safari, pulsanti Scegli cartella e Scegli file e invio rapido di link o testi" fetchpriority="high">
             </picture>
           </div>
         </figure>
       </div>
     </section>
 
-    <!-- Fascia sul bordo + Ctrl+V -->
+    <!-- Fascia sul bordo + Dual-Lane + Ctrl+V -->
     <section class="section" id="fascia">
       <div class="wrap split">
         <div>
@@ -211,8 +221,8 @@
 
           <ul class="feature-points">
             <li>
-              <strong>Invii paralleli a cascata</strong>
-              Trascina più file o cartelle sul bordo uno dopo l'altro: ogni trasferimento resta impilato con il proprio tasto <em>Annulla</em>.
+              <strong>Due corsie intelligenti in parallelo</strong>
+              File grandi e file piccoli scorrono su corsie separate senza bloccarsi a vicenda; ogni scheda sulla fascia ha il proprio tasto <em>Annulla</em> immediato.
             </li>
             <li>
               <strong><kbd>Ctrl+V</kbd> intelligente</strong>
@@ -261,8 +271,8 @@
               Si apre subito la pagina locale di AlVolo in Safari: nessun account, nessun download da App Store.
             </li>
             <li>
-              <strong>Invia, ricevi e disconnetti quando vuoi</strong>
-              Puoi attivare la conversione automatica delle foto <strong>HEIC → JPG</strong> (in processo isolato) e chiudere la sessione direttamente da iPhone con <em>Disconnetti</em>.
+              <strong>Invia, scarica in ZIP e disconnetti quando vuoi</strong>
+              Scarica più file insieme in un unico archivio ZIP su iPhone, converti le foto <strong>HEIC → JPG</strong> in locale e chiudi la sessione in qualsiasi momento con <em>Disconnetti</em>.
             </li>
           </ol>
 
@@ -271,32 +281,64 @@
       </div>
     </section>
 
-    <!-- Cronologia e personalizzazione -->
-    <section class="section" id="cronologia">
+    <!-- Convertitore offline integrato -->
+    <section class="section" id="convertitore">
       <div class="wrap">
-        <h2 class="section-title">Cronologia locale e interfaccia nativa.</h2>
-        <p class="section-lead">Ogni file, link o testo scambiato resta tracciato solo sul tuo PC, pronto da ritrovare o copiare in un clic.</p>
+        <h2 class="section-title">Convertitore offline integrato in 6 categorie.</h2>
+        <p class="section-lead">Trasforma immagini, video, audio, PDF, dati e archivi direttamente sul tuo PC prima di inviare, dalla Cronologia o automaticamente alla ricezione — senza mai caricare nulla online.</p>
 
         <div class="history-grid">
           <div class="shot-frame">
             <picture>
-              <source srcset="assets/img/cronologia-dark.png" media="(prefers-color-scheme: dark)">
-              <img src="assets/img/cronologia-light.png" width="1252" height="853" loading="lazy" alt="Cronologia di AlVolo con filtri Tutti, File, Link e testi, barra di ricerca e azioni Mostra o Copia">
+              <source srcset="assets/img/convertitore-dark.png" media="(prefers-color-scheme: dark)">
+              <img src="assets/img/convertitore-light.png" width="1252" height="853" loading="lazy" alt="Schermata del convertitore offline integrato di AlVolo 1.9.0 con le 6 categorie di formato configurabili">
             </picture>
           </div>
 
           <ul class="compact-facts">
             <li>
-              <strong>Ricerca e filtri istantanei</strong>
-              Filtra tra <em>Tutti</em>, <em>File</em> o <em>Link e testi</em> e cerca per nome file o contenuto direttamente in locale.
+              <strong>6 categorie complete in locale</strong>
+              Immagini (HEIC, WebP, AVIF, PNG, JPG), Video, Audio, Documenti e PDF, Dati/Testo e Archivi.
+            </li>
+            <li>
+              <strong>Al volo prima dell'invio, alla ricezione o in Cronologia</strong>
+              Scegli il formato desiderato direttamente prima di inviare, imposta regole automatiche per categoria oppure converti un file già salvato dalla Cronologia.
+            </li>
+            <li>
+              <strong>100% offline e in processo isolato</strong>
+              Nessun upload su siti esterni: ogni conversione gira sul tuo PC con controllo preventivo di memoria e spazio libero su disco.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cronologia, privacy testo e personalizzazione -->
+    <section class="section" id="cronologia">
+      <div class="wrap">
+        <h2 class="section-title">Cronologia locale, testi protetti e interfaccia nativa.</h2>
+        <p class="section-lead">Fino a 500 scambi recenti tracciati solo sul tuo PC, testi tenuti nascosti fino alla conferma e azioni rapide sempre a portata di clic.</p>
+
+        <div class="history-grid">
+          <div class="shot-frame">
+            <picture>
+              <source srcset="assets/img/cronologia-dark.png" media="(prefers-color-scheme: dark)">
+              <img src="assets/img/cronologia-light.png" width="1252" height="853" loading="lazy" alt="Cronologia di AlVolo 1.9.0 con filtri Tutti, File, Link e testi, barra di ricerca e azioni Mostra, Converti o Copia">
+            </picture>
+          </div>
+
+          <ul class="compact-facts">
+            <li>
+              <strong>Testi protetti fino ad Accetta</strong>
+              I messaggi in arrivo restano nascosti finché non premi <em>Accetta</em>; puoi poi leggerli nel lettore integrato, copiarli o salvarli in <code>.txt</code> in un clic.
+            </li>
+            <li>
+              <strong>Ricerca, filtri e Salva come...</strong>
+              Cerca nelle ultime 500 voci tra <em>Tutti</em>, <em>File</em> o <em>Link e testi</em>, converti file direttamente dalla lista e scegli la cartella di destinazione al volo con <em>Salva come...</em>.
             </li>
             <li>
               <strong>Tema automatico e colori di accento</strong>
-              Segue il tema chiaro o scuro di Windows, con 6 colori di accento calibrati più il colore di sistema di Windows.
-            </li>
-            <li>
-              <strong>Guida interattiva iniziale</strong>
-              Al primo avvio mostra i passaggi essenziali in pochi secondi, richiamabile in qualsiasi momento dalle Impostazioni.
+              Segue il tema chiaro o scuro di Windows, con 6 colori di accento calibrati più il colore di sistema di Windows e guida interattiva iniziale.
             </li>
           </ul>
         </div>
@@ -321,7 +363,7 @@
             </li>
             <li>
               <strong>Consenso esplicito e dispositivi fidati</strong>
-              Ogni trasferimento in ingresso chiede <em>Accetta</em> o <em>Rifiuta</em>. Puoi contrassegnare come <em>Fidato</em> un tuo dispositivo per ricevere senza interruzioni.
+              Ogni trasferimento in ingresso chiede <em>Accetta</em> o <em>Rifiuta</em> (con scelta cartella <em>Salva come...</em>). Puoi contrassegnare come <em>Fidato</em> un tuo dispositivo per ricevere senza interruzioni.
             </li>
             <li>
               <strong>Windows Defender e Mark of the Web (MotW)</strong>
@@ -334,7 +376,7 @@
               <tbody>
                 <tr>
                   <th scope="row">Versione attuale</th>
-                  <td>1.8.3</td>
+                  <td>1.9.0</td>
                 </tr>
                 <tr>
                   <th scope="row">Prezzo e licenza</th>
@@ -350,11 +392,19 @@
                 </tr>
                 <tr>
                   <th scope="row">Limite per singolo invio</th>
-                  <td>Fino a 100 file · max 16 GB</td>
+                  <td>Fino a 1.000 file · predefinito 50 GB (regolabile fino a 100 GB o nessun limite)</td>
                 </tr>
                 <tr>
                   <th scope="row">Limite testo / link</th>
                   <td>Fino a 64 KB</td>
+                </tr>
+                <tr>
+                  <th scope="row">Convertitore offline</th>
+                  <td>6 categorie (Immagini, Video, Audio, PDF, Dati, Archivi)</td>
+                </tr>
+                <tr>
+                  <th scope="row">Cronologia locale</th>
+                  <td>Fino a 500 voci con ricerca, filtri e conversione rapida</td>
                 </tr>
                 <tr>
                   <th scope="row">Sicurezza di rete</th>
@@ -382,17 +432,22 @@
         <div class="faq-list">
           <details>
             <summary>Come trasferire foto da iPhone a PC Windows senza cloud né cavi?</summary>
-            <p>Installa AlVolo su Windows dal Microsoft Store, collegati allo stesso Wi-Fi, clicca <strong>Abbina dispositivo</strong> e inquadra il codice QR con la Fotocamera dell'iPhone. Si apre una pagina locale in Safari da cui puoi inviare foto, file, link e testi direttamente al PC, con conversione automatica opzionale da HEIC a JPG.</p>
+            <p>Installa AlVolo su Windows dal Microsoft Store, collegati allo stesso Wi-Fi, clicca <strong>Abbina dispositivo</strong> e inquadra il codice QR con la Fotocamera dell'iPhone. Si apre una pagina locale in Safari da cui puoi inviare foto, file, link e testi direttamente al PC, con conversione automatica opzionale da HEIC a JPG e download multiplo in ZIP.</p>
+          </details>
+
+          <details>
+            <summary>Come funziona il convertitore file integrato?</summary>
+            <p>AlVolo 1.9.0 include un convertitore 100% offline organizzato in 6 categorie (Immagini, Video, Audio, Documenti/PDF, Dati/Testo e Archivi). Puoi convertire i file prima dell'invio, dalla Cronologia o automaticamente alla ricezione, senza mai caricare nulla su Internet.</p>
           </details>
 
           <details>
             <summary>AlVolo funziona senza connessione a Internet?</summary>
-            <p>Sì. Tutti i trasferimenti avvengono esclusivamente sulla tua rete locale Wi-Fi o LAN. Nessun file, link o testo passa da server esterni o servizi cloud.</p>
+            <p>Sì. Tutti i trasferimenti e le conversioni avvengono esclusivamente sulla tua rete locale Wi-Fi o LAN. Nessun file, link o testo passa da server esterni o servizi cloud.</p>
           </details>
 
           <details>
             <summary>Serve installare un'app su iPhone?</summary>
-            <p>No. Su iPhone AlVolo funziona direttamente in Safari dopo aver inquadrato il QR mostrato dal PC. Puoi inviare e ricevere foto, file, link e testi e chiudere la sessione in qualsiasi momento con il tasto <em>Disconnetti</em>.</p>
+            <p>No. Su iPhone AlVolo funziona direttamente in Safari dopo aver inquadrato il QR mostrato dal PC. Puoi inviare e ricevere foto, file, link e testi, scaricare più file in un unico archivio ZIP e chiudere la sessione in qualsiasi momento con il tasto <em>Disconnetti</em>.</p>
           </details>
 
           <details>
@@ -402,12 +457,12 @@
 
           <details>
             <summary>Quali sono i limiti di dimensione e numero di file?</summary>
-            <p>Ogni singolo invio supporta fino a 100 file per un massimo di 16 GB complessivi. I testi liberi e i link supportano fino a 64 KB.</p>
+            <p>Ogni singolo invio supporta fino a 1.000 file. Il limite di dimensione in ricezione è configurabile nelle Impostazioni (predefinito 50 GB; selezionabile tra 5 GB, 16 GB, 50 GB, 100 GB o nessun limite, con verifica automatica dello spazio libero su disco). I testi liberi e i link supportano fino a 64 KB.</p>
           </details>
 
           <details>
             <summary>Come protegge la sicurezza dei file sulla rete locale?</summary>
-            <p>I trasferimenti tra PC usano HTTPS/TLS 1.2 con certificate pinning e abbinamento protetto da PAKE (SPAKE2) con codice a 6 cifre e 4 simboli visivi (o QR). Ogni ricezione richiede consenso esplicito <em>Accetta/Rifiuta</em> (salvo dispositivi segnati come <em>Fidati</em>), i file ricevuti da altri PC vengono controllati con Windows Defender prima del salvataggio e contrassegnati con Mark of the Web (MotW).</p>
+            <p>I trasferimenti tra PC usano HTTPS/TLS 1.2 con certificate pinning e abbinamento protetto da PAKE (SPAKE2) con codice a 6 cifre e 4 simboli visivi (o QR). Ogni ricezione richiede consenso esplicito <em>Accetta/Rifiuta</em> (salvo dispositivi segnati come <em>Fidati</em>), i testi restano protetti fino ad <em>Accetta</em>, e i file ricevuti da altri PC vengono controllati con Windows Defender prima del salvataggio e contrassegnati con Mark of the Web (MotW).</p>
           </details>
 
           <details>
@@ -435,7 +490,7 @@
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <div>© 2026 Manuel Burdi · AlVolo v1.8.3</div>
+      <div>© 2026 Manuel Burdi · AlVolo v1.9.0</div>
       <div class="footer-links">
         <a href="https://apps.microsoft.com/detail/9NLWDHGXSX9T" rel="noopener">Microsoft Store</a>
         <a href="https://manuelburdi.github.io/alvolo-privacy/" rel="noopener">Privacy Policy</a>

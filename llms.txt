@@ -1,6 +1,6 @@
 # AlVolo
 
-> AlVolo is a free Windows 10 and Windows 11 (64-bit) utility by Manuel Burdi for transferring files, folders, links, and text over local Wi-Fi/LAN between Windows PCs and iPhone (via Safari) with no cloud, no account, no ads, and no telemetry.
+> AlVolo is a free Windows 10 and Windows 11 (64-bit) utility by Manuel Burdi for transferring and converting files, folders, links, and text over local Wi-Fi/LAN between Windows PCs and iPhone (via Safari) with a built-in 6-category offline file converter and no cloud, no account, no ads, and no telemetry.
 
 ## Official Links
 
@@ -9,10 +9,10 @@
 - [Microsoft Store](https://apps.microsoft.com/detail/9NLWDHGXSX9T): Official installer (Store ID: `9NLWDHGXSX9T`).
 - [Privacy Policy](https://manuelburdi.github.io/alvolo-privacy/): Full privacy documentation (zero telemetry, zero external servers).
 
-## Key Facts (Verified — v1.8.3)
+## Key Facts (Verified — v1.9.0)
 
 - **Author:** Manuel Burdi (`© 2026 Manuel Burdi`)
-- **Current Version:** `1.8.3`
+- **Current Version:** `1.9.0`
 - **Price:** Free. No account, no subscription, no ads, no telemetry.
 - **Supported Desktop Platforms:** Windows 10 and Windows 11 (64-bit).
 - **Supported Mobile Platform:** Any iPhone via Safari (no iPhone app installation required).
@@ -21,15 +21,17 @@
 
 ## Core Capabilities
 
-- **Screen-edge drop strip:** A 3 px coral strip on the right, left, or both monitor edges. Drag files or folders to the edge to send immediately, supporting stacked parallel transfers with a per-transfer *Cancel* button.
-- **iPhone without an app:** Scan a local QR code with the iPhone Camera to open AlVolo in Safari. Send and receive photos, files, links, and text; includes optional automatic HEIC-to-JPG conversion (in an isolated process) and a *Disconnect* button directly on iPhone.
+- **Built-in offline file converter (6 categories):** Convert Images (HEIC, WebP, AVIF, PNG, JPG), Video, Audio, Documents/PDF, Data/Text, and Archives completely offline in isolated local processes — on demand before sending, from History, or automatically on receive.
+- **Smart dual-lane transfers & screen-edge drop strip:** A 3 px coral strip on the right, left, or both monitor edges. Drag files or folders to the edge to send immediately; large and small files move on separate lanes without stalling each other, with stacked cards and a per-transfer *Cancel* button.
+- **iPhone without an app:** Scan a local QR code with the iPhone Camera to open AlVolo in Safari. Send and receive photos, files, links, and text; supports multi-file ZIP download on iPhone, local HEIC-to-JPG conversion, privacy-protected text preview, and a *Disconnect* button directly on iPhone.
+- **Privacy-first text & Save as...:** Incoming text stays hidden until *Accept*, then opens in a clean built-in viewer to read, copy, or save as `.txt`. Incoming file popups also offer a quick *Save as...* destination folder picker.
 - **Clipboard & shortcuts:** Smart `Ctrl+V` pastes screenshots, copied files, links, or plain text into the main window. Optional global shortcut `Alt+Shift+V` sends clipboard content directly to the default device.
-- **Local history & UI:** Searchable and filterable local history (`All`, `Files`, `Links and text`), automatic light/dark theme, 6 calibrated accent colors plus the Windows accent color, and an interactive first-run guide.
+- **Local history & UI:** Searchable and filterable local history up to 500 entries (`All`, `Files`, `Links and text`) with direct file conversion, automatic light/dark theme, 6 calibrated accent colors plus the Windows accent color, and an interactive first-run guide.
 
 ## Security & Limits
 
 - **Transport encryption:** HTTPS / TLS 1.2 on the local network, with certificate pinning between Windows PCs.
 - **Device pairing:** PC-to-PC pairing uses a 6-digit code protected by PAKE (SPAKE2) plus 4 visual verification symbols (or QR code).
 - **Consent & trust:** Explicit *Accept / Decline* prompt for incoming transfers, with an optional *Trusted* toggle for user-chosen devices.
-- **Malware & OS protection:** Files received from other PCs are scanned with Windows Defender prior to saving and tagged with Mark of the Web (MotW).
-- **Hard limits:** Up to 100 files and up to 16 GB per single transfer; plain text and links up to 64 KB.
+- **Malware & OS protection:** Files received from other PCs are scanned with Windows Defender prior to saving (MSIX-compatible) and tagged with Mark of the Web (MotW).
+- **Hard limits:** Up to 1,000 files per single transfer; incoming receive size limit configurable in Settings (50 GB default; selectable between 5 GB, 16 GB, 50 GB, 100 GB, or unlimited, with automatic free disk space checks); plain text and links up to 64 KB.
